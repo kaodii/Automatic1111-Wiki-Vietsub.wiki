@@ -1,4 +1,4 @@
-**Automatic1111 Wiki Vietsub! ***
+**Automatic1111 Wiki Vietsub!**
 
 - [Features](Features)
   - [Textual Inversion](Textual-Inversion)
