@@ -6,4 +6,4 @@
 - [Seed breaking changes](Seed-breaking-changes)
 - [Command Line Arguments and Settings](Command-Line-Arguments-and-Settings)
 - [Optimizations](Optimizations)
-- [Guides and Tutorials](Optimum-SDXL-Usage)
+- [Optimum SDXL Usage](Optimum-SDXL-Usage)
